@@ -1,5 +1,5 @@
 # Changes here will be overwritten by Copier; DO NOT edit manually.
-_commit: v1.3.5
+_commit: v1.3.7
 _src_path: gh:stromy-org/claude-marketplace-template
 author_name: William Masquelier
 client_name: Stromy
@@ -10,4 +10,5 @@ marketplace_slug: au-gov-data-marketplace
 plugin_description: 'Australian government research inside your own AI tools: Hansard
     across every parliament, federal legislation, procurement, political finance and
     statistics, served by the AU Gov Data connector'
+plugin_name: au-gov-data
 plugin_slug: au-gov-data-plugin
